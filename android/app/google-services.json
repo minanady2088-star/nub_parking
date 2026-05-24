@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625662345964",
+    "project_id": "nub-parking",
+    "storage_bucket": "nub-parking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625662345964:android:249896402f702120eadbc9",
+        "android_client_info": {
+          "package_name": "com.example.nub_barking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0Ir3WST8WmcXum5GZJRW0RFa_p4PRwFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
